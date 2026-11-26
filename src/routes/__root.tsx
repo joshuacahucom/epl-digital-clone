@@ -188,6 +188,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
       <head>
         <HeadContent />
         <script src="/site.js" defer></script>
+        <script src="/survey-popup.js" defer></script>
       </head>
       <body>
         {children}
@@ -214,6 +215,8 @@ function RootComponent() {
       ) {
         (window as unknown as { initSite: () => void }).initSite();
       }
+      const w = window as unknown as { initSurvey?: () => void };
+      if (typeof window !== "undefined" && typeof w.initSurvey === "function") w.initSurvey();
     };
     trigger();
     const raf = requestAnimationFrame(trigger);

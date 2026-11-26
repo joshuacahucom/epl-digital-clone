@@ -1551,3 +1551,23 @@ fieldset {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* GoHighLevel survey SV1: inline on the contact page, a popup everywhere else (public/survey-popup.js) */
+.panelbox:has(.ghl-frame){padding:0;border:0;background:none;box-shadow:none}
+.ghl-frame{display:block;min-height:420px}
+.ghl-survey{min-height:520px}
+.survey-anchor{display:block;scroll-margin-top:110px}
+.survey-open,.survey-open body{overflow:hidden}
+.survey-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;overflow:auto}
+.survey-modal[hidden]{display:none}
+.survey-backdrop{position:fixed;inset:0;background:rgba(1,38,41,.62);backdrop-filter:blur(3px)}
+.survey-panel{position:relative;width:min(640px,100%);margin:auto}
+.survey-close{position:absolute;top:-14px;right:6px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:var(--deep);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(1,38,41,.25)}
+.survey-close:hover{background:var(--mist)}
+.survey-frame{display:block;width:100%;border:0;overflow:hidden;min-height:340px;margin:-40px 0 -96px;clip-path:inset(40px 20px 0 20px round 20px)}
+.survey-loading{margin:0;padding:3rem 1rem;text-align:center;color:#fff}
+@media (max-width:640px){
+  .survey-modal{padding:56px 10px 10px;place-items:start center}
+  .survey-close{top:-46px;right:20px}
+  .survey-frame{margin-top:-48px;clip-path:inset(48px 20px 0 20px round 20px)}
+}
