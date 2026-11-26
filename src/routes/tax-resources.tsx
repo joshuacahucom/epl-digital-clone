@@ -19,7 +19,14 @@ export const Route = createFileRoute("/tax-resources")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "preload", as: "image", href: "/img/ph-tax-800.webp", imageSrcSet: "/img/ph-tax-800.webp 800w, /img/ph-tax-1200.webp 1200w", imageSizes: "100vw", fetchPriority: "high" },
+      {
+        rel: "preload",
+        as: "image",
+        href: "/img/ph-tax-800.webp",
+        imageSrcSet: "/img/ph-tax-800.webp 800w, /img/ph-tax-1200.webp 1200w",
+        imageSizes: "100vw",
+        fetchPriority: "high",
+      },
     ],
   }),
   component: TaxResourcesPage,

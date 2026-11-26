@@ -22,8 +22,23 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
-      { rel: "preload", as: "image", href: "/img/ph-hero-m.webp", media: "(max-width: 760px)", fetchPriority: "high" },
-      { rel: "preload", as: "image", href: "/img/ph-hero-1200.webp", imageSrcSet: "/img/ph-hero-800.webp 800w, /img/ph-hero-1200.webp 1200w, /img/ph-hero-1600.webp 1600w", imageSizes: "100vw", media: "(min-width: 761px)", fetchPriority: "high" },
+      {
+        rel: "preload",
+        as: "image",
+        href: "/img/ph-hero-m.webp",
+        media: "(max-width: 760px)",
+        fetchPriority: "high",
+      },
+      {
+        rel: "preload",
+        as: "image",
+        href: "/img/ph-hero-1200.webp",
+        imageSrcSet:
+          "/img/ph-hero-800.webp 800w, /img/ph-hero-1200.webp 1200w, /img/ph-hero-1600.webp 1600w",
+        imageSizes: "100vw",
+        media: "(min-width: 761px)",
+        fetchPriority: "high",
+      },
     ],
   }),
   component: IndexPage,
